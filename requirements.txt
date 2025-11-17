@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+openai>=1.23.6
+
+playwright
+asyncio
+httpx

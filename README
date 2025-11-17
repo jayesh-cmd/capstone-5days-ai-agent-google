@@ -1,0 +1,85 @@
+# 🛍️ AI Shopping Assistant Agent
+
+Your personal fashion buddy that helps you find the perfect outfit through natural conversation. Built with OpenAI GPT-4 and browser automation.
+
+**Capstone project for Google's 5-Day AI Agent Course**
+
+## ✨ Features
+
+- Natural language shopping conversations
+- Smart intent detection (shirt/bottom/chat/help)
+- Context-aware follow-up questions
+- Personalized H&M recommendations
+- Automated browser searches
+- Outfit coordination memory
+
+## 🚀 Quick Start
+
+1. **Install dependencies:**
+```bash
+pip install -r requirements.txt
+playwright install chromium
+```
+
+2. **Set up environment:**
+Create `.env` file:
+```env
+OPENAI_API_KEY=your_api_key_here
+```
+
+3. **Run:**
+```bash
+# CLI mode
+python orchestration.py
+
+# Web server mode
+uvicorn backend:app --reload
+```
+
+## 💬 Example Usage
+
+```
+You: I need a shirt for a coffee date tonight
+Agent: Night or day?
+You: Night
+Agent: I picked a dark oversized shirt for your night coffee date.
+      Searching on H&M... check your browser.
+```
+
+## 🛠️ Tech Stack
+
+- OpenAI GPT-4 (intent detection & recommendations)
+- Playwright (browser automation)
+- FastAPI (web server)
+- Python AsyncIO
+
+## 📋 Project Structure
+
+- `brain.py` - Core AI logic and state management
+- `orchestration.py` - CLI interface
+- `backend.py` - FastAPI server
+
+## 🎓 Learning Outcomes
+
+Built as part of Google's 5-Day AI Agent Course, learning:
+- Agentic AI system design
+- Intent classification
+- Tool integration
+- Conversational state management
+
+## 🔮 Future Ideas
+
+- Multi-user profiles
+- Voice interface
+- Complete outfit generation
+- Multi-store support
+
+## 🙏 Acknowledgments
+
+Thanks to the instructors and community from Google's 5-Day AI Agent Course for making this possible!
+
+---
+
+⭐ Star this repo if you found it helpful!
+
+**License:** MIT
